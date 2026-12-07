@@ -1,7 +1,6 @@
 <?php
 /**
- * Demo-Setup für WordPress Playground: legt Seiten, Kontaktformular und
- * Cookie-Hinweis an. Läuft nur einmal beim Start des Blueprints.
+ * Demo-Setup für WordPress Playground: legt Seiten und Kontaktformular an. Läuft nur einmal beim Start des Blueprints.
  * Beispielprojekt, keine echte Firma – alle Daten sind Platzhalter.
  */
 require_once '/wordpress/wp-load.php';
@@ -27,7 +26,7 @@ if ( class_exists( 'WPCF7_ContactForm' ) ) {
 		'form' =>
 "<label>Ihr Name*\n[text* your-name autocomplete:name]</label>\n\n" .
 "<label>Ihre E-Mail*\n[email* your-email autocomplete:email]</label>\n\n" .
-"<label>Worum geht es?\n[select your-topic include_blank \"Trau- & Eheringe\" \"Schmuck nach Maß\" \"Umarbeitung & Reparatur\" \"Etwas anderes\"]</label>\n\n" .
+"<label>Worum geht es?\n[select your-topic first_as_label \"— Bitte wählen —\" \"Trau- & Eheringe\" \"Schmuck nach Maß\" \"Umarbeitung & Reparatur\" \"Etwas anderes\"]</label>\n\n" .
 "<label>Ihre Nachricht*\n[textarea* your-message x6]</label>\n\n" .
 "[acceptance your-consent] Ich habe die Datenschutzerklärung (Musterseite) gelesen. [/acceptance]\n\n" .
 "[submit \"Anfrage senden\"]",
@@ -77,33 +76,3 @@ update_option( 'blogdescription', 'Beispielprojekt – keine echte Firma' );
 update_option( 'blog_public', 0 );
 update_option( 'permalink_structure', '' );
 update_option( 'WPLANG', '' );
-
-/* Cookie-Hinweis (Cookie Notice) */
-$defaults = get_option( 'cookie_notice_options', array() );
-$opts     = is_array( $defaults ) ? $defaults : array();
-$opts     = array_merge( $opts, array(
-	'message_text'  => 'Diese Beispielseite zeigt einen Cookie-Hinweis zu Demonstrationszwecken. Sie können Cookies akzeptieren oder ablehnen.',
-	'accept_text'   => 'Akzeptieren',
-	'refuse_text'   => 'Ablehnen',
-	'refuse_opt'    => true,
-	'revoke_cookies'=> true,
-	'revoke_message_text' => 'Sie können Ihre Cookie-Auswahl jederzeit ändern.',
-	'revoke_text'   => 'Cookie-Einstellungen',
-	'see_more'      => true,
-	'link_target'   => '_self',
-	'link_position' => 'banner',
-	'position'      => 'bottom',
-	'time'          => 'month',
-	'time_rejected' => 'month',
-	'hide_effect'   => 'fade',
-	'review_notice' => false,
-) );
-$opts['colors'] = array( 'text' => '#f6f1e8', 'button' => '#a8854f', 'bar' => '#17150f', 'bar_opacity' => 100 );
-$opts['see_more_opt'] = array(
-	'text'      => 'Datenschutzerklärung (Muster)',
-	'link_type' => 'page',
-	'id'        => $ds_id,
-	'link'      => '',
-	'sync'      => false,
-);
-update_option( 'cookie_notice_options', $opts );
