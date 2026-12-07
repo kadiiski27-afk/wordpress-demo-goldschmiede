@@ -25,8 +25,8 @@ for p in files:
     rel = p[len(THEME) + 1:]
     steps.append({"step": "writeFile", "path": f"{dest}/{rel}", "data": {"resource": "url", "url": f"{base}/{p}"}})
 steps += [
-    {"step": "installPlugin", "pluginData": {"resource": "wordpress.org/plugins", "slug": "cookie-notice"}, "options": {"activate": True}},
-    {"step": "installPlugin", "pluginData": {"resource": "wordpress.org/plugins", "slug": "contact-form-7"}, "options": {"activate": True}},
+    {"step": "installPlugin", "pluginData": {"resource": "url", "url": "https://downloads.wordpress.org/plugin/cookie-notice.3.1.22.zip"}, "options": {"activate": True}},
+    {"step": "installPlugin", "pluginData": {"resource": "url", "url": "https://downloads.wordpress.org/plugin/contact-form-7.6.2.6.zip"}, "options": {"activate": True}},
     {"step": "activateTheme", "themeFolderName": "goldschmiede-demo"},
     {"step": "runPHP", "code": "<?php require '/wordpress/wp-content/themes/goldschmiede-demo/demo/setup.php';"},
 ]
