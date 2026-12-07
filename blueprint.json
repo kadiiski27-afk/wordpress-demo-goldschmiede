@@ -1,0 +1,223 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "meta": {
+    "title": "Goldschmiede Beispiel – WordPress-Demo (Beispielprojekt, keine echte Firma)",
+    "description": "Eleganter WordPress-Einseiter mit Cookie-Banner, Kontaktformular und Musterseiten. Portfolio-Demo von Ivan Kadiysky.",
+    "author": "Ivan Kadiysky",
+    "categories": [
+      "demo",
+      "portfolio"
+    ]
+  },
+  "landingPage": "/",
+  "preferredVersions": {
+    "php": "8.3",
+    "wp": "latest"
+  },
+  "features": {
+    "networking": true
+  },
+  "login": true,
+  "steps": [
+    {
+      "step": "mkdir",
+      "path": "/wordpress/wp-content/themes/goldschmiede-demo"
+    },
+    {
+      "step": "mkdir",
+      "path": "/wordpress/wp-content/themes/goldschmiede-demo/assets"
+    },
+    {
+      "step": "mkdir",
+      "path": "/wordpress/wp-content/themes/goldschmiede-demo/assets/images"
+    },
+    {
+      "step": "mkdir",
+      "path": "/wordpress/wp-content/themes/goldschmiede-demo/content"
+    },
+    {
+      "step": "mkdir",
+      "path": "/wordpress/wp-content/themes/goldschmiede-demo/demo"
+    },
+    {
+      "step": "mkdir",
+      "path": "/wordpress/wp-content/themes/goldschmiede-demo/parts"
+    },
+    {
+      "step": "mkdir",
+      "path": "/wordpress/wp-content/themes/goldschmiede-demo/templates"
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/themes/goldschmiede-demo/assets/images/armband.jpg.b64",
+      "data": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/kadiiski27-afk/wordpress-demo-goldschmiede/main/theme/goldschmiede-demo/assets/images/armband.jpg.b64"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/themes/goldschmiede-demo/assets/images/hero.jpg.b64",
+      "data": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/kadiiski27-afk/wordpress-demo-goldschmiede/main/theme/goldschmiede-demo/assets/images/hero.jpg.b64"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/themes/goldschmiede-demo/assets/images/kette.jpg.b64",
+      "data": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/kadiiski27-afk/wordpress-demo-goldschmiede/main/theme/goldschmiede-demo/assets/images/kette.jpg.b64"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/themes/goldschmiede-demo/assets/images/ohrringe.jpg.b64",
+      "data": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/kadiiski27-afk/wordpress-demo-goldschmiede/main/theme/goldschmiede-demo/assets/images/ohrringe.jpg.b64"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/themes/goldschmiede-demo/assets/images/ringe.jpg.b64",
+      "data": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/kadiiski27-afk/wordpress-demo-goldschmiede/main/theme/goldschmiede-demo/assets/images/ringe.jpg.b64"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/themes/goldschmiede-demo/assets/images/werkstatt.jpg.b64",
+      "data": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/kadiiski27-afk/wordpress-demo-goldschmiede/main/theme/goldschmiede-demo/assets/images/werkstatt.jpg.b64"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/themes/goldschmiede-demo/content/datenschutz.html",
+      "data": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/kadiiski27-afk/wordpress-demo-goldschmiede/main/theme/goldschmiede-demo/content/datenschutz.html"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/themes/goldschmiede-demo/content/front-page.html",
+      "data": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/kadiiski27-afk/wordpress-demo-goldschmiede/main/theme/goldschmiede-demo/content/front-page.html"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/themes/goldschmiede-demo/content/impressum.html",
+      "data": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/kadiiski27-afk/wordpress-demo-goldschmiede/main/theme/goldschmiede-demo/content/impressum.html"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/themes/goldschmiede-demo/demo/setup.php",
+      "data": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/kadiiski27-afk/wordpress-demo-goldschmiede/main/theme/goldschmiede-demo/demo/setup.php"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/themes/goldschmiede-demo/functions.php",
+      "data": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/kadiiski27-afk/wordpress-demo-goldschmiede/main/theme/goldschmiede-demo/functions.php"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/themes/goldschmiede-demo/parts/footer.html",
+      "data": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/kadiiski27-afk/wordpress-demo-goldschmiede/main/theme/goldschmiede-demo/parts/footer.html"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/themes/goldschmiede-demo/parts/header.html",
+      "data": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/kadiiski27-afk/wordpress-demo-goldschmiede/main/theme/goldschmiede-demo/parts/header.html"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/themes/goldschmiede-demo/style.css",
+      "data": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/kadiiski27-afk/wordpress-demo-goldschmiede/main/theme/goldschmiede-demo/style.css"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/themes/goldschmiede-demo/templates/front-page.html",
+      "data": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/kadiiski27-afk/wordpress-demo-goldschmiede/main/theme/goldschmiede-demo/templates/front-page.html"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/themes/goldschmiede-demo/templates/index.html",
+      "data": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/kadiiski27-afk/wordpress-demo-goldschmiede/main/theme/goldschmiede-demo/templates/index.html"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/themes/goldschmiede-demo/templates/page.html",
+      "data": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/kadiiski27-afk/wordpress-demo-goldschmiede/main/theme/goldschmiede-demo/templates/page.html"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/themes/goldschmiede-demo/theme.json",
+      "data": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/kadiiski27-afk/wordpress-demo-goldschmiede/main/theme/goldschmiede-demo/theme.json"
+      }
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "wordpress.org/plugins",
+        "slug": "cookie-notice"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "wordpress.org/plugins",
+        "slug": "contact-form-7"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "activateTheme",
+      "themeFolderName": "goldschmiede-demo"
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php require '/wordpress/wp-content/themes/goldschmiede-demo/demo/setup.php';"
+    }
+  ]
+}

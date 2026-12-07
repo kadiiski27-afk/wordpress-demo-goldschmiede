@@ -1,0 +1,93 @@
+/*
+Theme Name: Goldschmiede Beispiel (Demo)
+Theme URI: https://github.com/kadiiski27-afk/wordpress-demo-goldschmiede
+Author: Ivan Kadiysky
+Description: Eleganter Block-Theme-Prototyp für eine Ein-Seiten-Website (Beispielprojekt, keine echte Firma). Portfolio-Demo.
+Version: 1.0.0
+Requires at least: 6.5
+Requires PHP: 7.4
+License: GPLv2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: goldschmiede-demo
+*/
+
+:root{
+  --gs-ink:#17150f; --gs-text:#2c2923; --gs-gold:#a8854f; --gs-gold-d:#8a6a38;
+  --gs-cream:#f6f1e8; --gs-line:#e4dccd; --gs-white:#fffdf9;
+  --gs-serif:Georgia,"Times New Roman",serif;
+}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--gs-white);color:var(--gs-text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:1.0625rem;line-height:1.7;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.wp-block-site-title{font-family:var(--gs-serif);font-weight:400;color:var(--gs-ink);line-height:1.2;letter-spacing:.01em}
+a{color:var(--gs-gold-d)}
+.gs-demo-bar{background:var(--gs-ink);color:#e9dfc9;text-align:center;font-size:.82rem;letter-spacing:.06em;padding:.5rem 1rem}
+.gs-header{display:flex;flex-wrap:wrap;gap:.5rem 2rem;align-items:center;justify-content:space-between;padding:1rem clamp(1rem,4vw,3rem);background:var(--gs-white);border-bottom:1px solid var(--gs-line);position:sticky;top:0;z-index:50}
+.gs-header .wp-block-site-title{margin:0;font-size:1.35rem;text-transform:uppercase;letter-spacing:.22em}
+.gs-header .wp-block-site-title a{color:var(--gs-ink);text-decoration:none}
+.gs-nav{display:flex;flex-wrap:wrap;gap:.25rem 1.6rem}
+.gs-nav a{color:var(--gs-text);text-decoration:none;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;padding:.35rem 0;border-bottom:1px solid transparent}
+.gs-nav a:hover,.gs-nav a:focus{border-bottom-color:var(--gs-gold);color:var(--gs-ink)}
+main{margin:0}
+main>*{margin-block-start:0}
+.wp-site-blocks>*{margin-block-start:0}
+/* Hero */
+.gs-hero{min-height:78vh}
+.gs-hero .wp-block-cover__inner-container{max-width:1200px;width:100%;padding:0 clamp(1.25rem,6vw,4rem)}
+.gs-hero h1{color:#fff;font-size:clamp(2.3rem,6vw,4.6rem);max-width:14ch;margin:0 0 1rem}
+.gs-hero p{color:#efe7d6;max-width:34rem;font-size:1.15rem}
+.gs-eyebrow{text-transform:uppercase;letter-spacing:.28em;font-size:.78rem;color:var(--gs-gold);margin:0 0 1rem}
+.gs-hero .gs-eyebrow{color:#d9b97d}
+.wp-block-button__link{border-radius:0!important;background:var(--gs-gold)!important;color:#fff!important;letter-spacing:.14em;text-transform:uppercase;font-size:.82rem;padding:.95rem 2rem!important;border:1px solid var(--gs-gold)}
+.wp-block-button__link:hover,.wp-block-button__link:focus{background:var(--gs-gold-d)!important;border-color:var(--gs-gold-d)}
+.is-style-outline .wp-block-button__link{background:transparent!important;color:#fff!important;border-color:#fff}
+/* Sections */
+.gs-section{padding:clamp(3.5rem,8vw,6.5rem) clamp(1.25rem,6vw,4rem)}
+.gs-section>*{max-width:1200px;margin-left:auto;margin-right:auto}
+.gs-section--cream{background:var(--gs-cream)}
+.gs-section h2{font-size:clamp(1.8rem,3.6vw,2.6rem);margin:0 auto 1.2rem}
+.gs-center{text-align:center}
+.gs-center p{max-width:40rem;margin-left:auto;margin-right:auto}
+.gs-about{align-items:center!important;gap:clamp(1.5rem,5vw,4rem)!important}
+.gs-about img{width:100%;height:auto;display:block}
+.gs-card{border-top:2px solid var(--gs-gold);background:var(--gs-white);padding:1.75rem 1.5rem 1.5rem;height:100%;box-sizing:border-box}
+.gs-card h3{font-size:1.35rem;margin:.2rem 0 .6rem}
+.gs-card p{margin:0;font-size:1rem}
+.gs-step-n{font-family:var(--gs-serif);color:var(--gs-gold);font-size:2.2rem;margin:0;line-height:1}
+/* Gallery */
+.gs-gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem}
+.gs-gallery figure{margin:0;overflow:hidden}
+.gs-gallery img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;display:block;transition:transform .5s ease}
+.gs-gallery figure:hover img{transform:scale(1.04)}
+.gs-note{font-size:.88rem;color:#6d655a}
+/* Contact form */
+.gs-form-wrap{max-width:720px!important}
+.wpcf7 form label{display:block;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gs-ink);margin-bottom:1.1rem}
+.wpcf7 input[type=text],.wpcf7 input[type=email],.wpcf7 select,.wpcf7 textarea{width:100%;box-sizing:border-box;margin-top:.4rem;padding:.8rem .9rem;border:1px solid #cfc5b2;border-radius:0;background:#fff;font:inherit;font-size:1rem;color:var(--gs-text);letter-spacing:0;text-transform:none}
+.wpcf7 input:focus,.wpcf7 select:focus,.wpcf7 textarea:focus{outline:2px solid var(--gs-gold);outline-offset:1px}
+.wpcf7 .wpcf7-acceptance label{text-transform:none;letter-spacing:0;font-size:.92rem}
+.wpcf7 input[type=submit]{background:var(--gs-gold);color:#fff;border:0;border-radius:0;padding:.95rem 2.2rem;letter-spacing:.14em;text-transform:uppercase;font-size:.82rem;cursor:pointer}
+.wpcf7 input[type=submit]:hover{background:var(--gs-gold-d)}
+.wpcf7 .wpcf7-not-valid-tip{font-size:.85rem;text-transform:none;letter-spacing:0}
+.wpcf7 form .wpcf7-response-output{margin:1.2rem 0 0;padding:.8rem 1rem;font-size:.95rem}
+/* Footer */
+.gs-footer{background:var(--gs-ink);color:#cfc6b3;padding:2.5rem clamp(1.25rem,6vw,4rem);font-size:.92rem}
+.gs-footer a{color:#e8d5aa}
+.gs-footer-inner{max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:1rem 2rem;justify-content:space-between;align-items:flex-start}
+.gs-footer p{margin:.2rem 0}
+.gs-footer-links a{margin-right:1.4rem}
+/* Legal pages */
+.gs-legal{max-width:760px;margin:0 auto;padding:3rem 1.25rem 5rem}
+.gs-legal .gs-muster{background:var(--gs-cream);border-left:3px solid var(--gs-gold);padding:1rem 1.25rem;font-size:.95rem}
+/* Responsive */
+@media (max-width:900px){
+  .gs-gallery{grid-template-columns:repeat(2,1fr)}
+  .gs-hero{min-height:68vh}
+}
+@media (max-width:781px){
+  .gs-header{position:static;justify-content:center;text-align:center}
+  .gs-nav{justify-content:center;gap:.25rem 1.1rem}
+}
+@media (max-width:480px){
+  .gs-gallery{gap:.5rem}
+  .gs-demo-bar{font-size:.74rem}
+}
